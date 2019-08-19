@@ -28,3 +28,12 @@ REP3:
 ![rep3 2](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep3/2.png)
 ![rep3 3](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep3/3.png)
 ![rep3 4](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep3/4.png)
+
+
+
+REP4:
+    -vizuelni dodatak da se tacka gledista pomera sa kretanjem auta
+    -dodavanjem druge ravni koja nailazi iza prve kako bi vizuelno bilo lepse animirano kretanje
+    -sitne promene kod promenjivih i konstrukcija globalnih promenjivih za neke koje su ranije  
+    bile nasumicno ubacene
+
