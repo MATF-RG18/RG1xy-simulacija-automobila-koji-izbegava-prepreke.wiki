@@ -45,4 +45,8 @@ REP 5:
     -ubacivanje prepreka koje nadolaze (kasnije ce biti ulepsane :D)
     -u narednom reportu pravimo koliziju sa preprekama 
 
+![Rep 5 1](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep5/1.png) 
+![Rep 5 2](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep5/2.png)
+![Rep 5 3](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep5/3.png)
+
 
