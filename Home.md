@@ -50,3 +50,10 @@ REP 5:
 ![Rep 5 3](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep5/3.png)
 
 
+
+REP 6:
+    -ubacena je jednostavna kolizija koja treba da se unapredi
+    -efekat je ubrzavanje auta
+    -vizuelno nema previse promena, kada se program pokrene efekat kolizije je ubrzavanje kretanja
+
+
