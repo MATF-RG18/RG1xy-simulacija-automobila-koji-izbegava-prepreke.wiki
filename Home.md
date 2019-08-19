@@ -40,3 +40,9 @@ REP4:
 ![rep4 1](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep4/1.png)
 ![rep4 2](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep4/2.png)
 ![rep4 3](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep4/3.png)
+
+REP 5:
+    -ubacivanje prepreka koje nadolaze (kasnije ce biti ulepsane :D)
+    -u narednom reportu pravimo koliziju sa preprekama 
+
+
