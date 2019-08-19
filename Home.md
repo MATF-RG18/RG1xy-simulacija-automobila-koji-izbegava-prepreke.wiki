@@ -1,6 +1,17 @@
-![Slika rep1(kord. sistem)](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep1/Screenshot%20from%202019-08-19%2017-25-07.png)
 
 REP1:
     -inicijalizacija projekta(promenjiva,callB fje,postavljanje osnovnih struktura..)
     -iscrtavanje kord. sistema
     -postavljanje tacke gledista
+
+![Slika rep1(kord. sistem)](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep1/Screenshot%20from%202019-08-19%2017-25-07.png)
+
+
+
+
+
+
+REP2: -postavljanje puta po kome ce prepreke da nadolaze -postavljanje kurzica(koji predstavlja auto(kasnije ce biti nacrtan autic)) na centru puta
+
+
+
