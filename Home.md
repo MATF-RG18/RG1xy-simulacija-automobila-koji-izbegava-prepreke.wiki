@@ -11,7 +11,10 @@ REP1:
 
 
 
-REP2: -postavljanje puta po kome ce prepreke da nadolaze -postavljanje kurzica(koji predstavlja auto(kasnije ce biti nacrtan autic)) na centru puta
+REP2: 
+-postavljanje puta po kome ce prepreke da nadolaze 
+-postavljanje kurzica(koji predstavlja auto(kasnije ce biti nacrtan autic)) na centru puta
 
 
+![REP2](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep2/Screenshot%20from%202019-08-19%2017-53-28.png)
 
