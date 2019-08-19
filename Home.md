@@ -56,4 +56,6 @@ REP 6:
     -efekat je ubrzavanje auta
     -vizuelno nema previse promena, kada se program pokrene efekat kolizije je ubrzavanje kretanja
 
+![rep 6 1](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep6/1.png)
+
 
