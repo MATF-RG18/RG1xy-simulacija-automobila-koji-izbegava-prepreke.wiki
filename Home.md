@@ -24,4 +24,7 @@ REP3:
     -promenjive koje su bile stelovane sada postaju globalne
     -ubacujemo kretanje auta u levo i desno
     -animacija kretanja tako sto put ide ka autu
-
+![rep3 1](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep3/1.png)
+![rep3 2](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep3/2.png)
+![rep3 3](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep3/3.png)
+![rep3 4](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep3/4.png)
