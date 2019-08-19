@@ -37,3 +37,6 @@ REP4:
     -sitne promene kod promenjivih i konstrukcija globalnih promenjivih za neke koje su ranije  
     bile nasumicno ubacene
 
+![rep4 1](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep4/1.png)
+![rep4 2](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep4/2.png)
+![rep4 3](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep4/3.png)
