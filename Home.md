@@ -68,4 +68,11 @@ REP 7:
     -kada se pokupi novcic ili nitro nestaju
     -ubacene dodatne fje za regulisanje svih gore navedenih stavki
 
+![rep7 1](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep7/1.png)
+![rep7 2](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep7/2.png)
+![rep7 3](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep7/3.png)
+![rep7 4](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep7/4.png)
+![rep7 5](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep7/5.png)
+![rep7 6](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep7/6.png)
+
 
