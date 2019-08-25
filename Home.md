@@ -65,6 +65,7 @@ REP 7:
     -igra organizovana kroz 3 faze u 1. se generise manji broj prepreka, u 2 .malo vise u 3. najvise
     -ubacene su levi i desni ivicnjak
     -nitro malo redizajniran
+    -ubacen novcic koji povecava skor i kamen kao smrtonosna prepreka
     -kada se pokupi novcic ili nitro nestaju
     -ubacene dodatne fje za regulisanje svih gore navedenih stavki
 
