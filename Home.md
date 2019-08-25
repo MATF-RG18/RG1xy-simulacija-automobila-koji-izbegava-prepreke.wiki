@@ -76,7 +76,7 @@ REP 7:
 ![rep7 5](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep7/5.png)
 ![rep7 6](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep7/6.png)
 
-REP 9:
+REP 8:
     -dodato je osvetljenje i materijali(ivicnjacima su dodati mterijali da podsecaju na travnatu podlogu)
     -sredjeni su detalji u vezi kretanja,realnije kretanje,bolje podeseni parametri nitro ubrzanja  i kolizije
     sa preprekama
