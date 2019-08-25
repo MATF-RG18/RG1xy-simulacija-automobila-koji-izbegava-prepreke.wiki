@@ -77,13 +77,13 @@ REP 7:
 ![rep7 6](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep7/6.png)
 
 REP 8:
-    -dodato je osvetljenje i materijali(ivicnjacima su dodati mterijali da podsecaju na travnatu podlogu)
+    -dodato je osvetljenje i materijali(ivicnjacima su dodati materijali da podsecaju na travnatu podlogu)
     -sredjeni su detalji u vezi kretanja,realnije kretanje,bolje podeseni parametri nitro ubrzanja  i kolizije
     sa preprekama
     -nitro modelovan da se rotira na putu
     -novcicima postavljen materijal da nalikuju na zlato
     -ubacen je high-score koji se ucitava iz datoteke i azurira svaki put kada se rekord u igri obori(HighScore.txt)
-    -modelovan je autic,kada se pokupi nitro menja boju auto kao i okruzenje i smrtonosna prepreka
+    -modelovan je autic,kada se pokupi nitro menja boju auto kao i okruzenje i smrtonosna prepreka u crvenu
     
 OPIS IGRE(DODATAK):
     -igra organizovana u 3 faze
