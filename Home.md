@@ -102,6 +102,11 @@ KOMANDE:
     'x' -> stopira tajmer
     'esc' -> gasimo igru
 
+![rep 8-1](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep%208%20Final/1.png)
+![rep 8-2](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep%208%20Final/2.png)
+![rep 8-3](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep%208%20Final/3.png)
+![rep 8-4](https://github.com/MATF-RG18/RG1xy-simulacija-automobila-koji-izbegava-prepreke/blob/master/rep%208%20Final/4.png)
+
 
 
 
